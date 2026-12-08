@@ -6,25 +6,25 @@ cask "ronja" do
     end
   end
 
-  version "0.39.0"
+  version "0.39.1"
 
   on_macos do
     on_arm do
-      sha256 "4f35cbcacf67af161565d8c569ab0f22fb95dc8c535b560db35c8dbec03d1d4f"
+      sha256 "a9a2769c35023a99405dd5fa9aaceb83dc4b931b092842dbd2211d113977bd5e"
       url "https://github.com/ronjatech/ronja-cli/releases/download/v#{version}/ronja_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "71e474956939154d2b49d221775643a53c0bb8043017146990ffae7cc61f1ff0"
+      sha256 "45a75fb222d09d88dd6bce9f3a56255783fe208b87efb3e54b1563ffda174e54"
       url "https://github.com/ronjatech/ronja-cli/releases/download/v#{version}/ronja_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "88f1969e9fd946df00c4d9f369f9611296e7ee0ce7ce15019a818d1216901c99"
+      sha256 "c7e0b55edadae8aa2cf91e3a54cfc6e108ce19508aa9ee71551ded632e99fa05"
       url "https://github.com/ronjatech/ronja-cli/releases/download/v#{version}/ronja_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a7dcc16bd237370f216e8862d9b28f759acd1c623ce7172018d93a8ac878869"
+      sha256 "af3d829110d580e470a9c27fabf7a0ebd283d914c18b6af4bd778b168baaadf9"
       url "https://github.com/ronjatech/ronja-cli/releases/download/v#{version}/ronja_#{version}_linux_amd64.tar.gz"
     end
   end
